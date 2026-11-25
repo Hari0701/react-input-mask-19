@@ -1,0 +1,58 @@
+{
+  "name": "react-input-mask-19",
+  "version": "1.0.0",
+  "description": "A drop-in replacement for react-input-mask that works with React 19, written in TypeScript.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && cp src/index.mjs src/index.d.mts dist/",
+    "test": "npm run build && node test/run.js && node --test test/react19.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "react",
+    "input",
+    "mask",
+    "masked-input",
+    "react-input-mask",
+    "react-19",
+    "typescript"
+  ],
+  "author": "Hariharan A T",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hari0701/react-input-mask-19.git"
+  },
+  "peerDependencies": {
+    "react": ">=16.8",
+    "react-dom": ">=16.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "chai": "^4.5.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^26.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  }
+}
