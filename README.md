@@ -36,4 +36,4 @@ The original project's 56 tests run against this package on React 18 and 19.
 
 ## License
 
-MIT. Based on react-input-mask by Nikita Lobanov.
+MIT. Based on react-input-mask by Nikita Lobachev.

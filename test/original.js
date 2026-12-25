@@ -1,4 +1,4 @@
-// From react-input-mask (MIT, (c) Nikita Lobanov), unchanged. Run through test/run.js.
+// From react-input-mask (MIT, (c) Nikita Lobachev), unchanged. Run through test/run.js.
 /* global describe, it */
 
 import React from 'react';

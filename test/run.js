@@ -1,4 +1,4 @@
-// Runs react-input-mask's own test suite (MIT, (c) Nikita Lobanov) against this package.
+// Runs react-input-mask's own test suite (MIT, (c) Nikita Lobachev) against this package.
 const path = require('path');
 const esbuild = require('esbuild');
 const { spawnSync } = require('child_process');
