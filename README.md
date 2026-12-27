@@ -4,6 +4,16 @@ A drop-in replacement for [react-input-mask](https://github.com/sanniassin/react
 
 `react-input-mask` 2.0.4 calls `findDOMNode`, which React 19 removed, so it crashes with `findDOMNode is not a function`. This package is a port of 2.0.4 with that replaced.
 
+## What's new
+
+Compared with `react-input-mask` 2.0.4:
+
+- Works with React 19: `findDOMNode` is replaced by refs.
+- Type definitions are included.
+- `inputRef` accepts a ref object as well as a function.
+- No runtime dependencies.
+- The workaround for Windows Phone browsers is removed.
+
 ```bash
 npm install react-input-mask-19
 ```
